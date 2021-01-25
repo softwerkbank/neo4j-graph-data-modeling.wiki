@@ -1,0 +1,3 @@
+== Ideas
+
+* Maybe it is useful, that employees can add books they read to show where they gained theoretical knowledge
