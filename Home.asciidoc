@@ -1,4 +1,4 @@
 == Ideas
 
 * Maybe it is useful, that employees can add books they read to show where they gained theoretical knowledge
-* Use the seven stages of expertise in software engineering[http://www.wayland-informatics.com/The%20Seven%20Stages%20of%20Expertise%20in%20Software.htm] from Wayland Informatics
+* Use the http://www.wayland-informatics.com/The%20Seven%20Stages%20of%20Expertise%20in%20Software.htm[seven stages of expertise in software engineering] from Wayland Informatics
